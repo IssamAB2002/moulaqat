@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "238380004180",
+    "project_id": "moulaqat-5dca9",
+    "storage_bucket": "moulaqat-5dca9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:238380004180:android:0f2e23f0881c6e5dce8ec1",
+        "android_client_info": {
+          "package_name": "com.example.moulaqat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyZLAt8_a3t8XJqUZMb2S0NUVbcHY5Gzs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
